@@ -1,0 +1,45 @@
+#include<iostream>
+using namespace std;
+
+void solve()
+{
+    int n;
+    cin >> n;
+    
+    long long prev;
+    long long ele ;
+
+    for (int i = 0; i < n ; i++)
+    {
+        cin >> ele;
+        if(ele ==  1)
+        {
+            ele++;
+        }
+
+        if(i > 0)
+        {
+            if(ele % prev == 0)
+            {
+                ele++;
+            }
+        }
+        prev = ele;
+        cout << ele << " ";
+    }
+    cout<<"\n";
+}
+
+int main()
+{
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t;
+    cin >> t;
+
+    while(t--)
+    {
+        solve();
+    }
+    return 0;
+}
