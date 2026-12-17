@@ -1,6 +1,6 @@
 #include<iostream>
 #include<string>
-#include<climits>
+#include <algorithm>
 using namespace std;
 
 void solve()
@@ -21,7 +21,7 @@ void solve()
 
     if(d % 2==1)
     {
-        cout << "DEN\n";
+        cout << "DA\n";
     }
     else cout << "NET\n";
 }
