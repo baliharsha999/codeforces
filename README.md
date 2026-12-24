@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 7 | 10 |
+| 8 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
+- [Uncategorized](#uncategorized) (2)
 - [brute force](#brute-force) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (1)
@@ -30,6 +30,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/baliharsha999/codeforces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/baliharsha999/codeforces/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 
 ### brute force
 
