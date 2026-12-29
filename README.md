@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 14 | 14 |
+| 15 | 14 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (3)
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (3)
 - [combinatorics](#combinatorics) (1)
@@ -33,6 +33,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/baliharsha999/codeforces/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/baliharsha999/codeforces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/baliharsha999/codeforces/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 
